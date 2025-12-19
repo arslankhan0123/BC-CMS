@@ -32,3 +32,7 @@ storage/installed
 public/themes/*/dist
 /.nova
 /.zed
+# Large files
+resources/GeoLite2-City_20210622/
+doc/bookingcore4.0.2.zip
+doc/booking-core-docs.zip
